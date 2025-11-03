@@ -13,6 +13,12 @@ class SessionService:
                 return session
         return None
 
+    def find_by_id(self, session_id: int) -> Session | None:
+        for session in self.session_store.sessions:
+            if session.session_id == session_id:
+                return session
+        return None
+
     def create_session(self, session_user) -> Session:
         session = Session(
             session_id=len(self.session_store.sessions) + 1,

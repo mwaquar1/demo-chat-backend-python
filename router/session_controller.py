@@ -2,7 +2,6 @@ from fastapi import APIRouter, Depends
 from starlette import status
 
 from service.SessionService import SessionService, get_session_service
-from store.session_store import SessionStore, get_session_store
 
 from model.session import SessionRequest, Session
 
@@ -13,7 +12,7 @@ router = APIRouter(
 
 
 @router.post("/", status_code=status.HTTP_201_CREATED)
-def create_session(session_request: SessionRequest, session_service: SessionService = Depends(get_session_service),):
+def create_session(session_request: SessionRequest, session_service: SessionService = Depends(get_session_service), ):
     session = create_or_get_session(session_request.session_user, session_service)
     return session
 
