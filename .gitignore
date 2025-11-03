@@ -1,0 +1,39 @@
+# Python cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.env/
+env/
+
+# IDE/project files
+.idea/
+*.iml
+
+# macOS system files
+.DS_Store
+
+# Log files
+*.log
+
+# SQLite database files
+*.sqlite3
+
+# Test and coverage outputs
+htmlcov/
+.coverage
+.tox/
+
+# VSCode settings
+.vscode/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Other
+*.bak
+*.swp
+
